@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Bitácora Estática</title>
+    <link>https://bitacora.ejemplo.com/</link>
+    <description>Sitio estático generado desde cero sin dependencias ni frameworks.</description>
+    <language>es</language>
+    <lastBuildDate>Mon, 21 Dec 2026 04:09:50 GMT</lastBuildDate>
+    <atom:link href="https://bitacora.ejemplo.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Construyendo un motor de plantillas minimalista</title>
+      <link>https://bitacora.ejemplo.com/blog/motor-de-plantillas/</link>
+      <guid isPermaLink="true">https://bitacora.ejemplo.com/blog/motor-de-plantillas/</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Cómo compilar interpolaciones, condicionales y bucles a un AST ligero en memoria.</description>
+    </item>
+    <item>
+      <title>Acerca de este generador</title>
+      <link>https://bitacora.ejemplo.com/acerca/</link>
+      <guid isPermaLink="true">https://bitacora.ejemplo.com/acerca/</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Cómo funciona SitiEstático por dentro sin usar ningún framework.</description>
+    </item>
+    <item>
+      <title>Recarga en vivo con Server-Sent Events</title>
+      <link>https://bitacora.ejemplo.com/blog/recarga-con-sse/</link>
+      <guid isPermaLink="true">https://bitacora.ejemplo.com/blog/recarga-con-sse/</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Por qué SSE es ideal para recargar el navegador en modo --watch sin necesitar WebSockets.</description>
+    </item>
+  </channel>
+</rss>

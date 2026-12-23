@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="{{ site.language }}">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{ title }} | {{ site.title }}</title>
+  <meta name="description" content="{{ site.description }}">
+  <link rel="alternate" type="application/rss+xml" title="{{ site.title }} RSS" href="/rss.xml">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/">{{ site.title }}</a>
+      <nav class="nav">
+        <a href="/">Inicio</a>
+        <a href="/tags/">Etiquetas</a>
+        <a href="/acerca/">Acerca</a>
+        <a href="/rss.xml">RSS</a>
+        <a href="/sitemap.xml">Sitemap</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="container">
+    {{{ content }}}
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>{{ site.title }} &mdash; Construido desde cero sin frameworks.</p>
+    </div>
+  </footer>
+</body>
+</html>

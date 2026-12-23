@@ -1,0 +1,37 @@
+<!-- layout: page -->
+<section class="hero">
+  <h1>{{ site.title }}</h1>
+  <p>{{ site.description }}</p>
+</section>
+
+{% if hasTags %}
+<section class="tags-bar">
+  <h2>Explorar por etiqueta</h2>
+  <ul class="tag-list">
+    {% for tag in tags %}
+    <li><a class="tag-badge" href="{{ tag.url }}">#{{ tag.name }} ({{ tag.count }})</a></li>
+    {% endfor %}
+  </ul>
+</section>
+{% endif %}
+
+<section class="posts-feed">
+  <h2>Publicaciones ({{ totalPages }})</h2>
+  {% if hasPages %}
+  <ul class="post-cards">
+    {% for item in pages %}
+    <li class="post-card">
+      <h3><a href="{{ item.url }}">{{ item.title }}</a></h3>
+      {% if item.date %}
+      <small class="post-meta">{{ item.date }}</small>
+      {% endif %}
+      {% if item.summary %}
+      <p>{{ item.summary }}</p>
+      {% endif %}
+    </li>
+    {% endfor %}
+  </ul>
+  {% else %}
+  <p>Aún no hay publicaciones.</p>
+  {% endif %}
+</section>

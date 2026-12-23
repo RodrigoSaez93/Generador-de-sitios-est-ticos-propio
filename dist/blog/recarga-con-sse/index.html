@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Recarga en vivo con Server-Sent Events | Bitácora Estática</title>
+  <meta name="description" content="Sitio estático generado desde cero sin dependencias ni frameworks.">
+  <link rel="alternate" type="application/rss+xml" title="Bitácora Estática RSS" href="/rss.xml">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/">Bitácora Estática</a>
+      <nav class="nav">
+        <a href="/">Inicio</a>
+        <a href="/tags/">Etiquetas</a>
+        <a href="/acerca/">Acerca</a>
+        <a href="/rss.xml">RSS</a>
+        <a href="/sitemap.xml">Sitemap</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="container">
+    <main class="main-layout">
+  <section class="primary-column">
+    <article class="post">
+  <header class="post-header">
+    <h1>Recarga en vivo con Server-Sent Events</h1>
+    
+    <p class="post-meta">
+      Publicado el <time datetime="2026-12-19">2026-12-19</time>
+       por <strong>Rodrigo</strong>
+    </p>
+    
+
+    
+    <ul class="tag-list">
+      
+      <li><a class="tag-badge" href="/tags/sse/">#sse</a></li>
+      
+      <li><a class="tag-badge" href="/tags/node/">#node</a></li>
+      
+      <li><a class="tag-badge" href="/tags/web/">#web</a></li>
+      
+    </ul>
+    
+  </header>
+
+  <div class="post-body">
+    <p>Para recargar el navegador automáticamente cuando guardas un archivo <code>.md</code> o <code>.html</code>, <strong>Server-Sent Events (SSE)</strong> es mucho más simple que WebSockets:</p>
+<ul>
+<li>Funciona sobre una conexión HTTP estándar (<code>text/event-stream</code>).</li>
+<li>El navegador reconecta solo usando la API nativa <code>EventSource(&#39;/__sse&#39;)</code>.</li>
+<li>No requiere implementar el handshake binario ni el framing de WebSockets.</li>
+</ul>
+  </div>
+</article>
+
+  </section>
+</main>
+
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Bitácora Estática &mdash; Construido desde cero sin frameworks.</p>
+    </div>
+  </footer>
+<script>
+(() => {
+  const es = new EventSource('/__sse');
+  es.addEventListener('reload', () => window.location.reload());
+  es.onerror = () => setTimeout(() => window.location.reload(), 1500);
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Construyendo un motor de plantillas minimalista | Bitácora Estática</title>
+  <meta name="description" content="Sitio estático generado desde cero sin dependencias ni frameworks.">
+  <link rel="alternate" type="application/rss+xml" title="Bitácora Estática RSS" href="/rss.xml">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/">Bitácora Estática</a>
+      <nav class="nav">
+        <a href="/">Inicio</a>
+        <a href="/tags/">Etiquetas</a>
+        <a href="/acerca/">Acerca</a>
+        <a href="/rss.xml">RSS</a>
+        <a href="/sitemap.xml">Sitemap</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="container">
+    <main class="main-layout">
+  <section class="primary-column">
+    <article class="post">
+  <header class="post-header">
+    <h1>Construyendo un motor de plantillas minimalista</h1>
+    
+    <p class="post-meta">
+      Publicado el <time datetime="2026-12-21">2026-12-21</time>
+       por <strong>Rodrigo</strong>
+    </p>
+    
+
+    
+    <ul class="tag-list">
+      
+      <li><a class="tag-badge" href="/tags/javascript/">#javascript</a></li>
+      
+      <li><a class="tag-badge" href="/tags/plantillas/">#plantillas</a></li>
+      
+      <li><a class="tag-badge" href="/tags/rendimiento/">#rendimiento</a></li>
+      
+    </ul>
+    
+  </header>
+
+  <div class="post-body">
+    <p>Un motor de plantillas no necesita miles de líneas de código si nos centramos en tres primitivas limpias:</p>
+<ol>
+<li><strong>Interpolación</strong>: <code>{{ variable }}</code> con escape HTML y <code>{{{ html }}}</code> sin escapar.</li>
+<li><strong>Condicionales</strong>: bloques <code>if</code> / <code>else</code> / <code>endif</code>.</li>
+<li><strong>Bucles</strong>: iteración sobre colecciones con <code>for item in lista</code>.</li>
+</ol>
+<pre><code class="language-js">const tpl = compileTemplate(&#39;&lt;h1&gt;{{ title }}&lt;/h1&gt;&#39;);
+console.log(tpl({ title: &#39;Hola mundo&#39; }));</code></pre>
+<blockquote><p>Precompilar cada plantilla a un árbol AST una sola vez evita volver a leer y tokenizar el HTML en cada página.</p></blockquote>
+  </div>
+</article>
+
+  </section>
+</main>
+
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Bitácora Estática &mdash; Construido desde cero sin frameworks.</p>
+    </div>
+  </footer>
+<script>
+(() => {
+  const es = new EventSource('/__sse');
+  es.addEventListener('reload', () => window.location.reload());
+  es.onerror = () => setTimeout(() => window.location.reload(), 1500);
+})();
+</script>
+</body>
+</html>

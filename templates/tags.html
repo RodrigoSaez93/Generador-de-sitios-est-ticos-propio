@@ -1,0 +1,13 @@
+<!-- layout: page -->
+<section class="tags-overview">
+  <h1>Todas las etiquetas</h1>
+  {% if hasTags %}
+  <ul class="tag-list">
+    {% for tag in tags %}
+    <li><a class="tag-badge" href="{{ tag.url }}">#{{ tag.name }} ({{ tag.count }})</a></li>
+    {% endfor %}
+  </ul>
+  {% else %}
+  <p>No hay etiquetas registradas.</p>
+  {% endif %}
+</section>

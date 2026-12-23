@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bitácora Estática | Bitácora Estática</title>
+  <meta name="description" content="Sitio estático generado desde cero sin dependencias ni frameworks.">
+  <link rel="alternate" type="application/rss+xml" title="Bitácora Estática RSS" href="/rss.xml">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/">Bitácora Estática</a>
+      <nav class="nav">
+        <a href="/">Inicio</a>
+        <a href="/tags/">Etiquetas</a>
+        <a href="/acerca/">Acerca</a>
+        <a href="/rss.xml">RSS</a>
+        <a href="/sitemap.xml">Sitemap</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="container">
+    <main class="main-layout">
+  <section class="primary-column">
+    <section class="hero">
+  <h1>Bitácora Estática</h1>
+  <p>Sitio estático generado desde cero sin dependencias ni frameworks.</p>
+</section>
+
+
+<section class="tags-bar">
+  <h2>Explorar por etiqueta</h2>
+  <ul class="tag-list">
+    
+    <li><a class="tag-badge" href="/tags/arquitectura/">#arquitectura (1)</a></li>
+    
+    <li><a class="tag-badge" href="/tags/javascript/">#javascript (1)</a></li>
+    
+    <li><a class="tag-badge" href="/tags/node/">#node (1)</a></li>
+    
+    <li><a class="tag-badge" href="/tags/plantillas/">#plantillas (1)</a></li>
+    
+    <li><a class="tag-badge" href="/tags/rendimiento/">#rendimiento (1)</a></li>
+    
+    <li><a class="tag-badge" href="/tags/sse/">#sse (1)</a></li>
+    
+    <li><a class="tag-badge" href="/tags/ssg/">#ssg (1)</a></li>
+    
+    <li><a class="tag-badge" href="/tags/web/">#web (1)</a></li>
+    
+  </ul>
+</section>
+
+
+<section class="posts-feed">
+  <h2>Publicaciones (3)</h2>
+  
+  <ul class="post-cards">
+    
+    <li class="post-card">
+      <h3><a href="/blog/motor-de-plantillas/">Construyendo un motor de plantillas minimalista</a></h3>
+      
+      <small class="post-meta">2026-12-21</small>
+      
+      
+      <p>Cómo compilar interpolaciones, condicionales y bucles a un AST ligero en memoria.</p>
+      
+    </li>
+    
+    <li class="post-card">
+      <h3><a href="/acerca/">Acerca de este generador</a></h3>
+      
+      <small class="post-meta">2026-12-20</small>
+      
+      
+      <p>Cómo funciona SitiEstático por dentro sin usar ningún framework.</p>
+      
+    </li>
+    
+    <li class="post-card">
+      <h3><a href="/blog/recarga-con-sse/">Recarga en vivo con Server-Sent Events</a></h3>
+      
+      <small class="post-meta">2026-12-19</small>
+      
+      
+      <p>Por qué SSE es ideal para recargar el navegador en modo --watch sin necesitar WebSockets.</p>
+      
+    </li>
+    
+  </ul>
+  
+</section>
+
+  </section>
+</main>
+
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Bitácora Estática &mdash; Construido desde cero sin frameworks.</p>
+    </div>
+  </footer>
+<script>
+(() => {
+  const es = new EventSource('/__sse');
+  es.addEventListener('reload', () => window.location.reload());
+  es.onerror = () => setTimeout(() => window.location.reload(), 1500);
+})();
+</script>
+</body>
+</html>

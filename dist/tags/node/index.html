@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Etiqueta: #node | Bitácora Estática</title>
+  <meta name="description" content="Sitio estático generado desde cero sin dependencias ni frameworks.">
+  <link rel="alternate" type="application/rss+xml" title="Bitácora Estática RSS" href="/rss.xml">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/">Bitácora Estática</a>
+      <nav class="nav">
+        <a href="/">Inicio</a>
+        <a href="/tags/">Etiquetas</a>
+        <a href="/acerca/">Acerca</a>
+        <a href="/rss.xml">RSS</a>
+        <a href="/sitemap.xml">Sitemap</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="container">
+    <main class="main-layout">
+  <section class="primary-column">
+    <section class="tag-detail">
+  <h1>Etiqueta: #node</h1>
+  <p>1 artículo(s) etiquetados con <strong>node</strong>.</p>
+
+  <ul class="post-cards">
+    
+    <li class="post-card">
+      <h3><a href="/blog/recarga-con-sse/">Recarga en vivo con Server-Sent Events</a></h3>
+      <small class="post-meta">2026-12-19</small>
+      <p>Por qué SSE es ideal para recargar el navegador en modo --watch sin necesitar WebSockets.</p>
+    </li>
+    
+  </ul>
+
+  <p><a href="/tags/">&larr; Ver todas las etiquetas</a></p>
+</section>
+
+  </section>
+</main>
+
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Bitácora Estática &mdash; Construido desde cero sin frameworks.</p>
+    </div>
+  </footer>
+<script>
+(() => {
+  const es = new EventSource('/__sse');
+  es.addEventListener('reload', () => window.location.reload());
+  es.onerror = () => setTimeout(() => window.location.reload(), 1500);
+})();
+</script>
+</body>
+</html>

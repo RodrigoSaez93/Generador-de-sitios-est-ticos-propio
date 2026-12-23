@@ -1,0 +1,17 @@
+<!-- layout: page -->
+<section class="tag-detail">
+  <h1>Etiqueta: #{{ tag.name }}</h1>
+  <p>{{ count }} artículo(s) etiquetados con <strong>{{ tag.name }}</strong>.</p>
+
+  <ul class="post-cards">
+    {% for item in pages %}
+    <li class="post-card">
+      <h3><a href="{{ item.url }}">{{ item.title }}</a></h3>
+      {% if item.date %}<small class="post-meta">{{ item.date }}</small>{% endif %}
+      {% if item.summary %}<p>{{ item.summary }}</p>{% endif %}
+    </li>
+    {% endfor %}
+  </ul>
+
+  <p><a href="/tags/">&larr; Ver todas las etiquetas</a></p>
+</section>

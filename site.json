@@ -1,0 +1,7 @@
+{
+  "title": "Bitácora Estática",
+  "description": "Sitio estático generado desde cero sin dependencias ni frameworks.",
+  "url": "https://bitacora.ejemplo.com",
+  "language": "es",
+  "author": "Rodrigo"
+}
